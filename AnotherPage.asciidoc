@@ -17,10 +17,14 @@ link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages[Git Code as abs
 == Some nested elements, which are not visible as Wiki page
 
 link:subPage/readMe.html[Sub-page (HTML) as relative link.^]
+This one doesn't work. The HTML file is not rendered but shown as source
+code.
 
 link:./subPage/readMe.html[Sub-page (HTML) as relative link with ./.^]
+This one doesn't work. The HTML file is not rendered but shown as source
+code.
 
-link:subPage/subSubPage/readMe[Sub-sub-page (Markdown) as relative link.^]
+link:subPage/subSubPage/readMe.md[Sub-sub-page (Markdown) as relative link.^]
 
-link:./subPage/subSubPage/readMe[Sub-sub-page (Markdown) as relative link with ./.^]
+link:./subPage/subSubPage/readMe.md[Sub-sub-page (Markdown) as relative link with ./.^]
 
