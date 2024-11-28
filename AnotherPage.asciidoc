@@ -25,6 +25,10 @@ This one doesn't work. The HTML file is not rendered but shown as source
 code.
 
 link:subPage/subSubPage/readMe.md[Sub-sub-page (Markdown) as relative link.^]
+This one doesn't work. The readme file is not rendered but shown as Markdown source
+code.
 
 link:./subPage/subSubPage/readMe.md[Sub-sub-page (Markdown) as relative link with ./.^]
+This one doesn't work. The readme file is not rendered but shown as Markdown source
+code.
 
