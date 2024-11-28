@@ -24,13 +24,13 @@ link:./subPage/readMe.html[Sub-page (HTML) as relative link with ./.^]
 This one doesn't work. The HTML file is not rendered but shown as source
 code.
 
-link:subPage/subSubPage/readMe.md[Sub-sub-page (Markdown) as relative link.^]
+link:subPage/subSubPage/File-name-with-dashes-defines-page-title.md[Sub-sub-page (Markdown) as relative link.^]
 This one doesn't work. The readme file is not rendered but shown as Markdown source
 code.
 
-link:./subPage/subSubPage/readMe.md[Sub-sub-page (Markdown) as relative link with ./.^]
+link:./subPage/subSubPage/File-name-with-dashes-defines-page-title.md[Sub-sub-page (Markdown) as relative link with ./.^]
 This one doesn't work. The readme file is not rendered but shown as Markdown source
 code.
 
 Intentionally, readMe.md was not meant to be a Wiki page. It should have been an example for some content, which is embedded into this Wiki page by link, ideally by relative link. However, it appears as self-contained root-level page and the URL is composed accordingly, effectively disregarding the folder structure of the file storage:
-link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/readMe[Sub-sub-page (Markdown) as root-level page.^]
+link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/File-name-with-dashes-defines-page-title[Sub-sub-page (Markdown) as root-level page.^]
