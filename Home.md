@@ -2,23 +2,14 @@
 
 This page is written in Markdown.
 
-link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/AnotherPage[Page AnotherPage as absolute link.^]
+[Page AnotherPage as absolute link.](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/AnotherPage)
 
-link:AnotherPage[Page AnotherPage as relative link.^]
+[Page AnotherPage as relative link.](AnotherPage)
 
-link:./AnotherPage[Page AnotherPage as relative link with ./.^]
+[Page AnotherPage as relative link with ./.](./AnotherPage)
 
-link:https://petervranken.github.io/dummyRepoToEvaluateGitPages/[GitPages as absolute link.^]
+[GitPages as absolute link.](https://petervranken.github.io/dummyRepoToEvaluateGitPages/)
 
-link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages[Git Code as absolute link.^]
+[Git Code as absolute link.](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages)
 
-# Some nested elements, which are not visible as Wiki page
-
-link:subPage/readMe.html[Sub-page (HTML) as relative link.^]
-
-link:./subPage/readMe.html[Sub-page (HTML) as relative link with ./.^]
-
-link:subPage/subSubPage/readMe[Sub-sub-page (Markdown) as relative link.^]
-
-link:./subPage/subSubPage/readMe[Sub-sub-page (Markdown) as relative link with ./.^]
 
