@@ -16,6 +16,6 @@ How to have URLs to a sub-section of a page? Let's try:
 
 [Title section on this page, absolute: ](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/readMe#Sub-Sub-Page)
 
-[Subsection on other page: ](/Home#The-differences-between-Git-Pages-and-Wiki)
+[Subsection on other page: ](Home#The-differences-between-Git-Pages-and-Wiki)
 
 [Subsection on other page, absolute: ](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/Home#The-differences-between-Git-Pages-and-Wiki)
