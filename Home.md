@@ -26,9 +26,9 @@ HTML formatted content in the Git Pages can of course be addressed by absolute U
 
 How to have URLs to a sub-section of a page? Let's try:
 
-[Subsection on this page: ](#The%20differences%20between%20Git%20Pages%20and%20Wiki)
+[Subsection on this page: ](#The-differences-between-Git-Pages-and-Wiki)
 
-[Subsection on this page, absolute: ](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/Home/#The%20differences%20between%20Git%20Pages%20and%20Wiki)
+[Subsection on this page, absolute: ](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/Home#The-differences-between-Git-Pages-and-Wiki)
 
 
 
