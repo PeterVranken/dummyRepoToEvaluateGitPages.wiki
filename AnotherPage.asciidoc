@@ -32,5 +32,5 @@ link:./subPage/subSubPage/readMe.md[Sub-sub-page (Markdown) as relative link wit
 This one doesn't work. The readme file is not rendered but shown as Markdown source
 code.
 
-Intentionally, readMe.md was not meant to be a Wiki page. It should have been an example for some content, which is embedded into Wiki page by link, ideally by relative link. However, it appears as self-contained root-level page and the URL is composed accordingly, effectively disregarding the folder structure of the file storage:
+Intentionally, readMe.md was not meant to be a Wiki page. It should have been an example for some content, which is embedded into this Wiki page by link, ideally by relative link. However, it appears as self-contained root-level page and the URL is composed accordingly, effectively disregarding the folder structure of the file storage:
 link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/readMe[Sub-sub-page (Markdown) as root-level page.^]
