@@ -12,6 +12,6 @@ How to have URLs to a sub-section of a page? Let's try:
 
 [Subsection on this page: ](#Subsection)
 
-[Subsection on this page, absolute: ](#https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/readMe#Subsection)
+[Subsection on this page, absolute: ](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/readMe/#Subsection)
 
-[Title section on this page, absolute: ](#https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/readMe#Sub-Sub%20Page)
+[Title section on this page, absolute: ](https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/readMe/#Sub-Sub%20Page)
