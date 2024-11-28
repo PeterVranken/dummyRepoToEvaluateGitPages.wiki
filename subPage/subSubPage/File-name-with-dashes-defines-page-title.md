@@ -1,9 +1,3 @@
----
-title: "This a the page title set by YAML metadata"
-author: P. Vranken-Ehlers
-fontsize: 12pt
----
-
 # Sub-Sub Page
 
 This page is written in Markdown. It is a file somewhere in a nested folder, but GitHub treats it as a normal root-level page. It is not a (private) sub-element of some other page.
