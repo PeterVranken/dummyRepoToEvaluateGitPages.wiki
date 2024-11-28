@@ -1,0 +1,26 @@
+= Another root-level Page
+
+This page is written in Asciidoc.
+
+link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki[Wiki as absolute link.^]
+
+link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages/wiki/Home[Page HOME as absolute link.^]
+
+link:Home[Page HOME as relative link.^]
+
+link:./Home[Page HOME as relative link with ./.^]
+
+link:https://petervranken.github.io/dummyRepoToEvaluateGitPages/[GitPages as absolute link.^]
+
+link:https://github.com/PeterVranken/dummyRepoToEvaluateGitPages[Git Code as absolute link.^]
+
+== Some nested elements, which are not visible as Wiki page
+
+link:subPage/readMe.html[Sub-page (HTML) as relative link.^]
+
+link:./subPage/readMe.html[Sub-page (HTML) as relative link with ./.^]
+
+link:subPage/subSubPage/readMe[Sub-sub-page (Markdown) as relative link.^]
+
+link:./subPage/subSubPage/readMe[Sub-sub-page (Markdown) as relative link with ./.^]
+
