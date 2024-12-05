@@ -3,3 +3,8 @@ Text before include
 include::https://petervranken.github.io/comFramework/canInterface/sampleIntegrations/timerDemo/whichCCompilerToUse.adoc[]
 
 Text afterbefore include
+
+Result: It doesn't work. Not the Asciidoc source code is included when
+reading and rendering the source code at GitHub side, but we get a link to
+the file as such. So, unfortunately, sharing Asciidoc source code by inlude
+directive is not possible. 
