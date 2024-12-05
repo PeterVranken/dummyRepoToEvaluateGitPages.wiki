@@ -1,0 +1,5 @@
+Text before include
+
+include::https://petervranken.github.io/comFramework/canInterface/sampleIntegrations/timerDemo/whichCCompilerToUse.adoc[]
+
+Text afterbefore include
